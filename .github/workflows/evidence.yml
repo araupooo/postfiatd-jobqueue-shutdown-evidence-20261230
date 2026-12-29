@@ -32,7 +32,7 @@ jobs:
           ('C05','Coro yield suspends a coroutine job and requeues it for resumption.',P,'1-600','yield','coro_yield'),
           ('C06','post schedules a function for asynchronous execution on the queue.',P,'1-600','post','post_job'),
           ('C07','JobType classifies jobs for prioritization and accounting.',P,'1-600','JobType','job_type'),
-          ('C08','makeJobQueue constructs the queue with worker configuration.',P,'1-600','makeJobQueue','make_job_queue'),
+          ('C08','JobQueue constructs the queue with worker configuration.',P,'1-600','JobQueue','make_job_queue'),
           ('C09','Coro provides coroutine job execution with explicit resumption.',P,'1-600','Coro','coro_jobs'),
           ('C10','resume requeues a suspended coroutine closure.',P,'1-600','resume','coro_resume'),
           ]
