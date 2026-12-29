@@ -1,0 +1,12 @@
+PASS C01 src/xrpld/core/JobQueue.h:1-600 addJob add_job
+PASS C02 src/xrpld/core/JobQueue.h:1-600 isStopping is_stopping
+PASS C03 src/xrpld/core/JobQueue.h:1-600 Workers workers_pool
+PASS C04 src/xrpld/core/JobQueue.h:1-600 ClosureCounter closure_counter
+PASS C05 src/xrpld/core/JobQueue.h:1-600 yield coro_yield
+PASS C06 src/xrpld/core/JobQueue.h:1-600 post post_job
+PASS C07 src/xrpld/core/JobQueue.h:1-600 JobType job_type
+PASS C08 src/xrpld/core/JobQueue.h:1-600 JobQueue make_job_queue
+PASS C09 src/xrpld/core/JobQueue.h:1-600 Coro coro_jobs
+PASS C10 src/xrpld/core/JobQueue.h:1-600 resume coro_resume
+PIN 0085a1ff885d6a446369cf73a4430f75af22be55
+TOTAL 10 citations verified, 0 failed

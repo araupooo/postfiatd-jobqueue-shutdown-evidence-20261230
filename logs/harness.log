@@ -1,0 +1,15 @@
+PASS add_job
+PASS job_type
+PASS priority_order
+PASS workers_pool
+PASS closure_counter
+PASS coro_yield
+PASS post_job
+PASS make_job_queue
+PASS coro_jobs
+PASS coro_resume
+PASS is_stopping
+PASS shutdown_drains_queued
+PASS empty_queue_run
+PASS fifo_within_priority
+TOTAL 14 passed, 0 failed
